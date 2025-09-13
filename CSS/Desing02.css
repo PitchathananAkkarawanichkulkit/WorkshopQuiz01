@@ -1,0 +1,62 @@
+.container {
+    height: 700px;
+    border: 2px solid #065df5;
+    border-radius: 10px;
+    padding: 10px;
+    display: grid;
+    grid-template-columns: 2fr 2fr 2fr 2fr;
+    grid-template-rows: 2fr 2fr 2fr;
+    grid-template-areas:
+        "BoxNumber1 BoxNumber2 BoxNumber2 BoxNumber3"
+        "BoxNumber1 BoxNumber4 BoxNumber5 BoxNumber6"
+        "BoxNumber1 BoxNumber7 BoxNumber8 BoxNumber6";
+}
+
+.container div {
+    border: 2px solid #f9fbf9d7;
+    padding: 10px;
+    color: #eff4f2;
+    font-weight: bold;
+    font-size: 30px;
+}
+
+.BoxNumber1 {
+    background-color: #beff7a;
+    grid-area: BoxNumber1;
+    
+}
+
+.BoxNumber2 {
+    background-color: #ff8f4a;
+    grid-area: BoxNumber2;
+}
+
+.BoxNumber3 {
+    background-color: #5714ff;
+    grid-area: BoxNumber3;
+}
+
+.BoxNumber4 {
+    background-color: #52f4ff;
+    grid-area: BoxNumber4;
+}
+
+.BoxNumber5 {
+    background-color: #ff2929;
+    grid-area: BoxNumber5;
+}
+
+.BoxNumber6 {
+    background-color: #008d30;
+    grid-area: BoxNumber6;
+}
+
+.BoxNumber7 {
+    background-color: #ff4aff;
+    grid-area: BoxNumber7;
+}
+
+.BoxNumber8 {
+    background-color: #0f989e;
+    grid-area: BoxNumber8;
+}
